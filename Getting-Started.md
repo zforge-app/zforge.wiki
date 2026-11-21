@@ -54,7 +54,7 @@ New windows use the mode of the last browser window you closed. You can also set
 ## Windows and tabs
 
 - **File ▸ New Zforge Window** (`⌘N`) opens another window.
-- **File ▸ New tab** (`⌘T`) opens a tab in the current window.
+- **File ▸ New Tab** (`⌘T`) opens a tab in the current window.
 
 Every window and tab has its own location, selection, view mode and Back/Forward history (`⌘[` and `⌘]`). For the complete list of shortcuts, see [Keyboard Shortcuts](Keyboard-Shortcuts).
 

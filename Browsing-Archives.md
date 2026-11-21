@@ -44,7 +44,7 @@ Automatic previews and thumbnails of items inside archives have size limits so t
 - **Preview solid archives**. In a solid archive (common with 7z, RAR and compressed tarballs), files are compressed together in blocks. A file in a solid block is measured by the compressed size of its whole block, because Zforge has to read the whole block to show it.
 - **Preview on removable drives** and **Preview on network volumes**. Both are off by default. When one is on, it has its own size limit.
 
-An item over a limit keeps its icon and shows a **Load Preview** button. Quick Look, **Load Preview** and Open always work, whatever the limits.
+An item over a limit keeps its icon and shows a **Load Preview** button, with the reason underneath: for example "This item is larger than the 512 MB preview limit set in Settings.", or that previews on removable drives are off. Quick Look, **Load Preview** and Open always work, whatever the limits.
 
 ## Get Info
 
@@ -58,7 +58,7 @@ Many archive formats don't store every date. A date the archive doesn't record s
 
 ## Opening a file with its default app
 
-Double-click a file inside an archive, or choose `File ▸ Open` (`⌘↓`), to open it in its default app. `File ▸ Open with` lets you pick another app. Zforge extracts only that file to a temporary session folder and opens it from there. The copy is read-only, and if the archive came from the internet, the copy is marked as downloaded too. Edits you make in the other app are not saved back into the archive. To change an archive's contents, see [Creating and Editing Archives](Creating-and-Editing-Archives).
+Double-click a file inside an archive, or choose `File ▸ Open` (`⌘↓`), to open it in its default app. `File ▸ Open With` lets you pick another app. Zforge extracts only that file to a temporary session folder and opens it from there. The copy is read-only, and if the archive came from the internet, the copy is marked as downloaded too. Edits you make in the other app are not saved back into the archive. To change an archive's contents, see [Creating and Editing Archives](Creating-and-Editing-Archives).
 
 Opening an item over 1 GB asks for confirmation first (**Large Archive Item**). Temporary copies are removed when you close the last window showing the archive. Copies left over after a crash are removed the next time you start Zforge, once they are older than 24 hours; see [Privacy and Permissions](Privacy-and-Permissions#working-copies).
 
@@ -70,7 +70,7 @@ Drag files or folders from an archive to Finder, to the Desktop, or to a folder 
 
 If an archive encrypts its file names, Zforge asks for the password when you open it. The **Encrypted Archive** sheet asks for the password, then you click **Unlock**. If the password is wrong, the sheet stays open and says "Incorrect password. Try again." Click **Cancel** to give up without opening the archive. Zforge keeps the password in memory only while the archive is open and never saves it to disk.
 
-Some archives encrypt only the file contents. These open and list their items without a password, and Zforge asks for the password when you extract or test them. See [Extracting and Testing](Extracting-and-Testing).
+Some archives encrypt only the file contents. These open and list their items without a password. Zforge asks for the password in the same sheet the first time you open, preview, Quick Look, share, extract or test an item; the sheet says which of these it is for. Selecting an encrypted item does not ask on its own: its preview says "The contents of this item are encrypted. Load Preview asks for the password." Once a password works, Zforge keeps it in memory for that archive, so the other items open without asking again. See [Extracting and Testing](Extracting-and-Testing).
 
 ## Split archives and compressed tarballs
 

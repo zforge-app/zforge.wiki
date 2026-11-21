@@ -39,7 +39,13 @@ Zforge tells you why. The most common messages:
 | --- | --- | --- |
 | "The password is incorrect." / "Incorrect password. Try again." | The password you typed does not match. | Type it again; passwords are case-sensitive. |
 | "The volume "name" of this split archive is missing. Put all of its volumes in the same folder and try again." | One part of a split archive (for example `.002` or `.part2.rar`) is not next to the others. | Put every volume in the same folder, then open any of them. |
-| "The archive is empty or unsupported." | 7-Zip could not read the file: it is damaged, incomplete, or not an archive format Zforge supports. A missing *last* volume of a `.001`, `.002`… set also ends up here, because Zforge cannot tell how many volumes there should be. | Download or copy the archive again, check that every volume is present, and check [Supported Formats](Supported-Formats). |
+| "The archive is damaged: "name" cannot be decompressed." / "…does not match its checksum." | The data of that item is corrupt. The message names the first damaged item, with its path inside the archive. | Download or copy the archive again. Other items may still extract; select them and extract only those. |
+| "The archive is incomplete: its end is missing." | The file was cut short, for example by an interrupted download or copy. A missing *last* volume of a `.001`, `.002`… set can also read this way, because Zforge cannot tell how many volumes there should be. | Download or copy the archive again, and check that every volume is present. |
+| "The archive is damaged: its headers cannot be read." | The archive's table of contents is corrupt. | Get a fresh copy of the archive. |
+| "Part of the archive is missing." | Data the archive refers to is not there, for example a volume that was never downloaded. | Put every volume in the same folder, or get a fresh copy. |
+| ""name" uses a compression method Zforge does not support." / "The archive uses a feature Zforge does not support." | The archive was made with a method or feature the built-in 7-Zip cannot read. | See [Supported Formats](Supported-Formats); ask the sender for a ZIP or 7z archive. |
+| "The file is not an archive, or its format is not supported." | No supported format recognizes the file. It may have the wrong extension, or not be an archive at all. | Check [Supported Formats](Supported-Formats). |
+| "The archive could not be read." | Zforge could not read the file and 7-Zip gave no more specific cause. | Check that the disk is connected and the file is readable, then try again. |
 | "The archive changed since it was opened. Reopen it to continue." | Another app changed or replaced the archive while you were browsing it. | Close the archive and open it again. |
 
 > **Note:** An archive whose file list is encrypted can report a wrong password even when the real problem is damage. If you are sure the password is right, run **Validate** (below) or get a fresh copy.

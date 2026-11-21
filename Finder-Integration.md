@@ -95,7 +95,7 @@ Go to **Settings ▸ General ▸ Archives Opened from Finder**. The **When Zforg
 
 This setting only applies to archive types that Zforge opens by default. An archive whose type opens with another app always opens in Zforge when you send it with **Open With ▸ Zforge** or drop it on the Dock icon. Archives you open from inside Zforge, from Shortcuts or Siri, or from the Zforge submenu in Finder are never affected.
 
-> **Note:** macOS sends Zforge the same request for a double-click, Open With and a Dock drop. So for a type that already opens with Zforge by default, Open With and a Dock drop follow this setting too.
+> **Note:** macOS sends Zforge the same request for a double-click, Open With and a Dock drop. So for a type that already opens with Zforge by default, Open With and a Dock drop follow this setting too, as the footer under the setting says.
 
 ## How Extract from Finder works
 

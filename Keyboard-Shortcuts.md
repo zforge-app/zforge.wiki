@@ -16,7 +16,7 @@ The window uses the language you chose for Zforge. See [Languages](Languages).
 | --- | --- | --- |
 | `⌘Z` | Undo | Undoes the last covered file operation (for example a move, rename or new folder). `⇧⌘Z` redoes it. |
 | `⌘N` | New Zforge Window | |
-| `⌘T` | New tab | Opens a tab in the current window. |
+| `⌘T` | New Tab | Opens a tab in the current window. |
 | `⇧⌘N` | New Folder | Creates an untitled folder and starts renaming it. Not available inside archives, in Recents or in search results. |
 | `⌃⌥⌘N` | New Folder with Selection | Moves the selected local items into a new folder. They must share the same parent folder. |
 | `⌘D` | Duplicate | Local items only. |
@@ -108,10 +108,10 @@ Hold `⌥` (Option) while a menu is open to swap some commands for a related one
 | Menu | Command | With `⌥` | Notes |
 | --- | --- | --- | --- |
 | File | New Folder | New Folder with Selection | Also available directly with `⌃⌥⌘N`. |
-| File, item shortcut menu | Open with | Always open with | Also sets the chosen app as the default for that file. Local files only. |
+| File, item shortcut menu | Open With | Always Open With | Also sets the chosen app as the default for that file. Local files only. |
 | File, item shortcut menu | Quick Look | Slideshow | `⌥⌘Y` in the File menu. |
 | Edit | Paste | Move Items Here | `⌥⌘V`. |
-| Item shortcut menu | Copy | Copy pathname | Copies the paths as text, one per line. Local items only. |
+| Item shortcut menu | Copy | Copy Pathname | Copies the paths as text, one per line. Local items only. |
 | Item shortcut menu | Move to Trash | Delete Immediately… | Local items only. |
 
 ## Moving through items

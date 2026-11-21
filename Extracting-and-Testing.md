@@ -19,7 +19,7 @@ The folder name is the archive's name without its format suffix: `Photos.zip` ex
 
 All extract actions work on a multiple selection. Each archive is extracted in turn, into its own place:
 
-- **Extract to "Name"** and **Extract All** create one folder per archive. The menu item lists every folder name, separated by commas, for example `Extract to "Photos, Invoices"`, so you can see the result before you click.
+- **Extract to "Name"** and **Extract All** create one folder per archive. The menu item lists every folder name, separated by commas, for example `Extract to "Photos, Invoices"`, so you can see the result before you click. A compressed tarball loses both suffixes: `Backup.tar.zst` and `Backup.tgz` both extract into `Backup`.
 - **Extract Here** puts the contents of every archive into the folder that holds it.
 - **Extract…** puts the contents of every archive into the one folder you choose.
 
@@ -56,7 +56,7 @@ Select **Apply this decision to all conflicts** to use the same answer for the r
 
 ## Passwords
 
-When an archive is encrypted, Zforge asks for its password in an **Encrypted Archive** sheet. Type the password and click **Unlock**, or click **Cancel** to stop. If the password is wrong, the sheet asks again with **Incorrect password. Try again.** Passwords are kept only in memory and are never saved.
+When an archive is encrypted, Zforge asks for its password in an **Encrypted Archive** sheet that names what it is for, such as "Enter the password to extract "Photos.zip"." or "Enter the password to validate "Photos.zip"." Type the password and click **Unlock**, or click **Cancel** to stop. If the password is wrong, the sheet asks again with **Incorrect password. Try again.** Passwords are kept only in memory and are never saved.
 
 When you extract several archives, the password you enter is tried on the next ones as well; Zforge asks again only when an archive needs a different one.
 
@@ -68,7 +68,7 @@ While an extraction runs, the window shows a progress indicator with a descripti
 
 If you click **Cancel**:
 
-- Extraction stops as soon as possible, and any archives still waiting in the same batch are not extracted.
+- Extraction stops as soon as possible, and any archives still waiting in the same batch are not extracted. No error message appears, and the view refreshes to show what was already written.
 - Files that were already written stay in the destination. Zforge does not remove a partly extracted folder, so delete it yourself if you don't want to keep it.
 - The archive itself is never changed by extracting.
 
@@ -83,10 +83,10 @@ If something goes wrong, for example a damaged archive, a missing volume, or not
 
 What to expect:
 
-- **One or several archives.** With a multiple selection, Zforge checks the archives one after another while showing **Validating archives…**.
+- **One or several archives.** With a multiple selection, Zforge checks every archive, one after another, while showing **Validating archives…**. An encrypted one asks for its password; the password you type is tried on the next archives too.
 - **Split archives.** Validating any volume checks the whole set, once per selection.
 - **Encrypted archives.** Zforge asks for the password as described above, because encrypted data can only be checked after it is decrypted.
-- **Results.** When every archive passes, **Archives validated successfully.** appears at the top of the window. If an archive fails, Zforge shows an alert describing the problem and does not check the remaining archives.
+- **Results.** When every archive passes, **Archives validated successfully.** appears at the top of the window. When you validate one archive and it fails, an alert describes the problem. When you validate several and any fail, a sheet lists each invalid archive by name with the reason (hover over a row to see its full path), and, when some passed, says "Every other archive is valid." Click **OK** to close it. If you click **Cancel** during the check, the remaining archives are not tested; any invalid archive found before that is still listed.
 
 Validate is offered for archives in folders, not for archives you are browsing inside another archive.
 

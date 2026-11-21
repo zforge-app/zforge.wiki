@@ -33,7 +33,7 @@ New Folder is not available in Recents, search results, the computer and Network
 - **Copy** (`⌘C`) puts the selected files and folders on the clipboard, ready to paste in Zforge, Finder or other apps.
 - **Paste** (`⌘V`) copies the items on the clipboard into the current folder.
 - **Move Items Here** (`⌥⌘V`) moves them instead. In the `Edit` menu, hold Option to see it in place of **Paste**.
-- **Copy pathname**: hold Option in an item's shortcut menu and **Copy** becomes **Copy pathname**. It copies the full path as text, one path per line when several items are selected.
+- **Copy Pathname**: hold Option in an item's shortcut menu and **Copy** becomes **Copy Pathname**. It copies the full path as text, one path per line when several items are selected.
 
 There is no Cut (`⌘X`) for files: copy, then use **Move Items Here**. When an item with the same name already exists in the destination, Zforge gives the new item a unique name instead of replacing the existing one.
 
@@ -53,8 +53,8 @@ You can drag between Zforge windows and tabs, and between Zforge and Finder or o
 ## Open, Share and Quick Look
 
 - **Open** (`File ▸ Open`, double-click or `⌘↓`) enters folders and archives inside Zforge and opens other files in their default app.
-- **Open with** (in the `File` menu and the shortcut menu) lists the apps that can open the selection, plus **Other…** to pick any app. With several files selected, it lists only apps that can open all of them.
-- **Always open with** appears when you hold Option. It opens the file and remembers that app for that file only, not for every file of its type.
+- **Open With** (in the `File` menu and the shortcut menu) lists the apps that can open the selection, plus **Other…** to pick any app. With several files selected, it lists only apps that can open all of them.
+- **Always Open With** appears when you hold Option. It opens the file and remembers that app for that file only, not for every file of its type.
 - **Share** (toolbar or shortcut menu) opens the standard macOS share menu for the selected files.
 - **Quick Look** (Space or `⌘Y`) previews the selection in the Quick Look panel. Hold Option to get **Slideshow** (`⌥⌘Y`), which plays the selected files full screen.
 

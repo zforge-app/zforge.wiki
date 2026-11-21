@@ -31,7 +31,7 @@ When you grant a folder, Zforge stores a **security-scoped bookmark** for it in 
 ## Reviewing and revoking access
 
 - **Automation folders** are listed in **Settings ▸ Automation**. Each has a **Remove** button; removing a folder blocks new requests from agents and shortcuts. Operations already running are not stopped by this; cancel them from the client that started them.
-- **Browser folders** (Home and the other folders you granted while browsing) have no list in Settings yet. Removing a folder from the sidebar does not revoke its access. If the stored grant for Home stops working, Zforge forgets it and asks for Home again.
+- **Browser folders** (Home and the other folders you granted while browsing) have no list in Settings. Removing a folder from the sidebar does not revoke its access. If the stored grant for Home stops working, Zforge forgets it and asks for Home again.
 
 To revoke every grant at once, quit Zforge and delete its container, `~/Library/Containers/io.libor.Zforge`. This also resets all your settings. The exact steps and every other location Zforge uses are in [Installing and Updating](Installing-and-Updating#uninstalling-completely). The next launch asks for Home again.
 
