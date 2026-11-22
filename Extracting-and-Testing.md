@@ -56,7 +56,7 @@ Select **Apply this decision to all conflicts** to use the same answer for the r
 
 ## Passwords
 
-When an archive is encrypted, Zforge asks for its password in an **Encrypted Archive** sheet that names what it is for, such as "Enter the password to extract "Photos.zip"." or "Enter the password to validate "Photos.zip"." Type the password and click **Unlock**, or click **Cancel** to stop. If the password is wrong, the sheet asks again with **Incorrect password. Try again.** Passwords are kept only in memory and are never saved.
+When an archive is encrypted, Zforge asks for its password in an **Encrypted Archive** sheet that names what it is for, such as "Enter the password to extract "Photos.zip"." or "Enter the password to validate "Photos.zip"." Type the password and click **Unlock**, or click **Cancel** to stop. If the password is wrong, the sheet asks again with **Incorrect password. Try again.** Cancelling the sheet, or a wrong password, leaves nothing on disk: no empty files or folders from the attempt, so the next try does not ask about conflicts. Passwords are kept only in memory and are never saved.
 
 When you extract several archives, the password you enter is tried on the next ones as well; Zforge asks again only when an archive needs a different one.
 
